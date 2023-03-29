@@ -1,2 +1,2 @@
-## Objetivo da Sprint
+## Objetivo
 ## Burndown

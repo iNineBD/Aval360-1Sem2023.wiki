@@ -26,7 +26,7 @@
 
 ### Fluxograma Administrador
 
-Disponível através de download em [PDF](drive.google.com/u/1/uc?id=1YWe28c5e72Zst9Fh9sC2dYP9ynsYBhe1 &texport=download)
+Disponível através de download em [PDF](https://drive.google.com/file/d/1YWe28c5e72Zst9Fh9SC2dYP9yn5YBhc1/view?usp=share_link)
 
 
 

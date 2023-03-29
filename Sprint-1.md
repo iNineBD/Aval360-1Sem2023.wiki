@@ -8,25 +8,34 @@
 # 💡Fluxogramas do Funcionamento do Projeto
 
 
-### Fluxograma Tela Inicial
+## Fluxograma Tela Inicial
+### O fluxograma da tela inicial tem como objetivo , a identificação da tela de login ou de cadastro
 
 ![image](https://user-images.githubusercontent.com/117841950/228623872-11cb0f2d-68c0-4fc2-9603-21778339e4a0.png)
 
-### Fluxograma Cadastro Aluno
+## Fluxograma Cadastro Aluno
+### O fluxograma do cadastro demonstra as "informações" necessárias para iniciar o cadastro no sistema
 
 ![image](https://user-images.githubusercontent.com/117841950/228624803-bd8af56d-01dd-4592-b8c4-b959898a1a47.png)
 
-### Fluxograma de Login
+## Fluxograma de Login
+### O fluxograma de login demonstra como entrar no ambiente, e a falha ao digitar a identificação incorreta.
 
 ![image](https://user-images.githubusercontent.com/117841950/228627491-7294f4f6-9762-4f7d-905f-4f2ea76e9052.png)
 
-### Fluxograma Sistema do Aluno
+## Fluxograma Sistema do Aluno
+### O fluxograma do sistema do aluno demonstra como sera o usuario principal(Aluno) respondera as perguntas, demonstra erros ao responder as perguntas e fornece um feedback ao final da avaliação
 
 ![image](https://user-images.githubusercontent.com/117841950/228627649-bf75ce50-dce4-4742-928b-cdd0ce70caed.png)
 
-### Fluxograma Administrador
+## Fluxograma Administrador
+
+### O fluxograma do administrador mostra a possibilidade do controle de turmas, sprints e a visualização dos dashboards.
 
 Disponível através de download em [PDF](https://drive.google.com/file/d/1YWe28c5e72Zst9Fh9SC2dYP9yn5YBhc1/view?usp=share_link)
+
+## Conclusão da Sprint
+### Ao final da primeira sprint, espera-se que a equipe tenha uma compreensão clara dos objetivos do projeto e das funcionalidades que devem ser implementadas na primeira versão do produto. Além disso, espera-se que o fluxograma permita uma melhor visualização do processo completo do produto e ajude a identificar possíveis pontos de melhoria. Com essas informações em mãos, a equipe estará pronta para dar início à implementação do produto na segunda sprint.
 
 
 

@@ -26,7 +26,7 @@
 
 ### Fluxograma Administrador
 
-Disponível através de download em [PDF](blob:https://brc-visio.officeapps.live.com/074ddba0-cc71-4afb-b233-a1a8c50d35e2)
+Disponível através de download em [PDF](https://brc-visio.officeapps.live.com/074ddba0-cc71-4afb-b233-a1a8c50d35e2)
 
 
 

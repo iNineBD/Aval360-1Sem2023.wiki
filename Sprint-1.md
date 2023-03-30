@@ -37,12 +37,8 @@
 ## Conclusão da Sprint
 ### Ao final da primeira sprint, espera-se que a equipe tenha uma compreensão clara dos objetivos do projeto e das funcionalidades que devem ser implementadas na primeira versão do produto. Além disso, espera-se que o fluxograma permita uma melhor visualização do processo completo do produto e ajude a identificar possíveis pontos de melhoria. Com essas informações em mãos, a equipe estará pronta para dar início à implementação do produto na segunda sprint.
 
-
-
-
-
-
-
-
+---------------------------------------------
 
 ## 🔥 Burndown
+
+![WhatsApp Image 2023-03-29 at 21 39 17](https://user-images.githubusercontent.com/117841950/228698679-779eb880-0eb7-4773-940d-cfc0a4df1358.jpeg)

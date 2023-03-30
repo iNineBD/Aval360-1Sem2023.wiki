@@ -43,6 +43,6 @@
 
 ![Captura de tela 2023-03-29 215103](https://user-images.githubusercontent.com/117841950/228700357-0084e1e0-c89e-446a-88d0-3f83b56d39f1.png)
 
-![Captura de tela 2023-03-29 215136](https://user-images.githubusercontent.com/117841950/228700406-23540a0c-7c16-43c3-b36c-a2534f01114c.png)
+
 
 

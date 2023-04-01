@@ -39,9 +39,9 @@
 
 ---------------------------------------------
 
-## 🔥 Burndown
+## Planner
 
-![Captura de tela 2023-03-29 215103](https://user-images.githubusercontent.com/117841950/228700357-0084e1e0-c89e-446a-88d0-3f83b56d39f1.png)
+![WhatsApp Image 2023-03-31 at 22 32 20](https://user-images.githubusercontent.com/77554165/229259411-33b050f5-7917-43ad-8849-ec3c43312a44.jpeg)
 
 
 

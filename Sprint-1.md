@@ -26,7 +26,7 @@
 ## Fluxograma Sistema do Aluno
 ### O fluxograma do sistema do aluno demonstra como sera o usuario principal(Aluno) respondera as perguntas, demonstra erros ao responder as perguntas e fornece um feedback ao final da avaliação
 
-![image](https://user-images.githubusercontent.com/117841950/228627649-bf75ce50-dce4-4742-928b-cdd0ce70caed.png)
+![image](https://user-images.githubusercontent.com/117841950/229813348-839437c9-3716-48ff-a5e0-208f6a2d06a5.png)
 
 ## Fluxograma Administrador
 

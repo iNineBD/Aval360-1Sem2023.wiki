@@ -33,4 +33,7 @@ Essa ferramenta permite gerenciar todas informações dos usuários e monitorar 
 (GIF CONTROLE DE TURMAS)
 
 # 🎮Controle de Times
-O Controle de Times engloba todos integrantes 
+O Controle de Times esta inserido no Controle de Turmas, e opera gerenciando todos integrantes colaboradores que participam da aplicação<br>
+Esta feramente permite administrar todas informações dos times e integrantes, ela que é responsável pela visualização direta dos integrantes que participarão da avaliação.<br>
+
+(GIF CONTROLE DE TIMES)

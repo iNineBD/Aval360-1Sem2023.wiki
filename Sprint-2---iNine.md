@@ -14,7 +14,8 @@ Nessa técnica, o indivíduo avalia suas próprias habilidades, competências e 
 A auto avaliação é uma oportunidade para o indivíduo se autoconhecer e ter um maior envolvimento em seu processo de desenvolvimento profissional.<br>
 No momento, a auto avaliação esta focada no recolhimento de respostas, para que futuramente sejam exibidas métricas de desempenho que vão auxiliar na compreensão de resultados e feedback.
 
-(GIF AUTO AVALIAÇÃO)
+![ezgif com-crop](https://user-images.githubusercontent.com/117841950/233545884-3f839512-ba21-4703-9649-7e37c0113edf.gif)
+
 ***
 
 ## Avaliação de Grupo
@@ -23,7 +24,10 @@ A avaliação do grupo, por sua vez, é uma vertente em que o indivíduo é aval
 Essa técnica permite que o indivíduo receba feedback sobre seu desempenho de várias perspectivas diferentes e possa identificar comportamentos ou habilidades.<br>
 A avaliação do grupo também pode ser uma ferramenta poderosa para identificar oportunidades de melhoria na comunicação e colaboração entre os membros da equipe.
 
-(GIF AVALIAÇÂO DE GRUPO)
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/117841950/233551361-19e34fb9-db9e-444d-8389-cec95deb940b.gif)
+
+
+
 ***
 
 # 🕹Controles de Turmas

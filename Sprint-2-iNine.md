@@ -53,6 +53,13 @@ https://user-images.githubusercontent.com/117841950/233716794-3d2a11a9-83a1-4f84
 
 ![image](https://user-images.githubusercontent.com/117841950/233718638-b525ae0e-6930-449b-9c1e-c9685b986f44.png)
 
+<h2 align="center">Checklist Avaliação</h2>
+
+- [x] Nova Turma concluído
+- [x] Visualizar Turmas concluído
+- [x] Editar Turmas concluído
+- [x] Excluir Turmas concluído
+
 <h1 align="center">🎮Controle de Times</h1>
 
 O Controle de Times esta inserido no Controle de Turmas, e opera gerenciando todos integrantes colaboradores que participam da aplicação<br>

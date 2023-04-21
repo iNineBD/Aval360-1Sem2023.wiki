@@ -63,5 +63,7 @@ Esta feramente permite administrar todas informações dos times, ela que é res
 ***
 <h1 align="center">🔥Burndown</h1>
 
+Clique na Imagem para obter mais informações
+
 [![Alt Text](https://user-images.githubusercontent.com/117841950/233720484-f677d745-68b0-4ac0-a762-1ffa74b2387a.png)](https://fatecspgov-my.sharepoint.com/:x:/g/personal/beatriz_bonatto_fatec_sp_gov_br/EaMTlLPVA5tGgh7cetYffGQBmzizocsF7nUIq7DPC1vO3Q?e=wKIcvj)
 

@@ -47,7 +47,7 @@ A Avaliação do grupo também pode ser uma ferramenta poderosa para identificar
 
 <h1 align="center">🕹Controles de Turmas</h1>
 
-O Controle de Turmas gerencia times e integrantes, englobando-os dentro da aplicação, é um elemento essencial para a aplicação efetiva da Avaliação 360° em um ambiente escolar ou profissional.<br>
+O Controle de Turmas gerencia times, que por sua vez, os inclua dentro da aplicação, é um elemento essencial para a aplicação efetiva da Avaliação 360° em um ambiente escolar ou profissional.<br>
 Essa ferramenta permite gerenciar todas informações dos usuários e monitorar o progresso da Avaliação, garantindo que todos os dados estejam em perfeita harmonia e que todas as etapas sejam concluídas com sucesso.<br>
 
 (GIF CONTROLE DE TURMAS)
@@ -55,6 +55,6 @@ Essa ferramenta permite gerenciar todas informações dos usuários e monitorar 
 <h1 align="center">🎮Controle de Times</h1>
 
 O Controle de Times esta inserido no Controle de Turmas, e opera gerenciando todos integrantes colaboradores que participam da aplicação<br>
-Esta feramente permite administrar todas informações dos times e integrantes, ela que é responsável pela visualização direta dos integrantes que participarão da Avaliação.<br>
+Esta feramente permite administrar todas informações dos times, ela que é responsável pela visualização direta dos integrantes que participarão da Avaliação.<br>
 
 (GIF CONTROLE DE TIMES)

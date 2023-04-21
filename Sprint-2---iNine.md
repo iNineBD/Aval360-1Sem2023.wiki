@@ -14,7 +14,7 @@ Nessa técnica, o indivíduo Avalia suas próprias habilidades, competências e 
 A Auto Avaliação é uma oportunidade para o indivíduo se Autoconhecer e ter um maior envolvimento em seu processo de desenvolvimento profissional.<br>
 No momento, a Auto Avaliação esta focada no recolhimento de respostas, para que futuramente sejam exibidas métricas de desempenho que vão auxiliar na compreensão de resultados e feedback.
 
-![ezgif com-crop](https://user-images.githubusercontent.com/117841950/233545884-3f839512-ba21-4703-9649-7e37c0113edf.gif)
+https://user-images.githubusercontent.com/117841950/233708953-c9be4e9c-3d71-4fed-acba-04f22bf4bafa.mp4
 
 <h2 align="center">Respostas Salvas em Json</h2>
 
@@ -26,7 +26,12 @@ A Avaliação do grupo, por sua vez, é uma vertente em que o indivíduo é aval
 Essa técnica permite que o indivíduo receba feedback sobre seu desempenho de várias perspectivas diferentes e possa identificar comportamentos ou habilidades.<br>
 A Avaliação do grupo também pode ser uma ferramenta poderosa para identificar oportunidades de melhoria na comunicação e colaboração entre os membros da equipe.
 
-![ezgif com-video-to-gif](https://user-images.githubusercontent.com/117841950/233551361-19e34fb9-db9e-444d-8389-cec95deb940b.gif)
+https://user-images.githubusercontent.com/117841950/233709005-1541a4c3-5394-46ad-be40-c595800a43a1.mp4
+
+<h2 align="center">Respostas Salvas em Json</h2>
+
+![image](https://user-images.githubusercontent.com/117841950/233714275-e22a820f-4e9a-4e8f-b15e-ce4305d3d8c3.png)
+
 
 <h2 align="center">Checklist Avaliação</h2>
 

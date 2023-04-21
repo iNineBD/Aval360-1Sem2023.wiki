@@ -40,14 +40,6 @@ https://user-images.githubusercontent.com/117841950/233709005-1541a4c3-5394-46ad
 - [x] Identificação Usuário Avaliado concluído
 - [x] Respostas Salvas Automaticamente concluído
 
-
-
-
-
-
-
-
-
 ***
 
 <h1 align="center">🕹Controles de Turmas</h1>
@@ -55,7 +47,11 @@ https://user-images.githubusercontent.com/117841950/233709005-1541a4c3-5394-46ad
 O Controle de Turmas gerencia times, que por sua vez, os inclua dentro da aplicação, é um elemento essencial para a aplicação efetiva da Avaliação 360° em um ambiente escolar ou profissional.<br>
 Essa ferramenta permite gerenciar todas informações dos usuários e monitorar o progresso da Avaliação, garantindo que todos os dados estejam em perfeita harmonia e que todas as etapas sejam concluídas com sucesso.<br>
 
-(GIF CONTROLE DE TURMAS)
+https://user-images.githubusercontent.com/117841950/233716794-3d2a11a9-83a1-4f84-bfc0-994f1c116777.mp4
+
+<h2 align="center">Respostas Salvas em Json</h2>
+
+![image](https://user-images.githubusercontent.com/117841950/233718638-b525ae0e-6930-449b-9c1e-c9685b986f44.png)
 
 <h1 align="center">🎮Controle de Times</h1>
 
@@ -63,3 +59,9 @@ O Controle de Times esta inserido no Controle de Turmas, e opera gerenciando tod
 Esta feramente permite administrar todas informações dos times, ela que é responsável pela visualização direta dos integrantes que participarão da Avaliação.<br>
 
 (GIF CONTROLE DE TIMES)
+
+***
+<h1 align="center">🔥Burndown</h1>
+
+[![Alt Text](https://user-images.githubusercontent.com/117841950/233720484-f677d745-68b0-4ac0-a762-1ffa74b2387a.png)](https://fatecspgov-my.sharepoint.com/:x:/g/personal/beatriz_bonatto_fatec_sp_gov_br/EaMTlLPVA5tGgh7cetYffGQBmzizocsF7nUIq7DPC1vO3Q?e=wKIcvj)
+

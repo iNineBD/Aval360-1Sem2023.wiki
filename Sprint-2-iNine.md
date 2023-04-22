@@ -53,7 +53,7 @@ https://user-images.githubusercontent.com/117841950/233716794-3d2a11a9-83a1-4f84
 
 ![image](https://user-images.githubusercontent.com/117841950/233718638-b525ae0e-6930-449b-9c1e-c9685b986f44.png)
 
-<h2 align="center">Checklist Avaliação</h2>
+<h2 align="center">Checklist Controle de Turmas</h2>
 
 - [x] Nova Turma concluído
 - [x] Visualizar Turmas concluído
@@ -62,10 +62,18 @@ https://user-images.githubusercontent.com/117841950/233716794-3d2a11a9-83a1-4f84
 
 <h1 align="center">🎮Controle de Times</h1>
 
-O Controle de Times esta inserido no Controle de Turmas, e opera gerenciando todos integrantes colaboradores que participam da aplicação<br>
+O Controle de Times esta inserido no Controle de Turmas, e opera gerenciando todos os times colaboradores que participam da aplicação<br>
 Esta feramente permite administrar todas informações dos times, ela que é responsável pela visualização direta dos integrantes que participarão da Avaliação.<br>
 
-(GIF CONTROLE DE TIMES)
+https://user-images.githubusercontent.com/117841950/233761467-a033dace-3d99-459e-9bb4-9ad25e0c8037.mp4
+
+<h2 align="center">Checklist Controle de Times</h2>
+
+- [x] Novo Time concluído
+- [x] Visualizar Times concluído
+- [x] Editar Times concluído
+- [x] Excluir Times concluído
+- [x] Visualizar Integrantes concluído
 
 ***
 <h1 align="center">🔥Burndown</h1>

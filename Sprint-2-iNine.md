@@ -67,6 +67,10 @@ Esta feramente permite administrar todas informações dos times, ela que é res
 
 https://user-images.githubusercontent.com/117841950/233761467-a033dace-3d99-459e-9bb4-9ad25e0c8037.mp4
 
+<h2 align="center">Respostas Salvas em Json</h2>
+
+![image](https://user-images.githubusercontent.com/117841950/233762462-b55cf9e9-f94e-47c9-9ef9-a631560bd9c2.png)
+
 <h2 align="center">Checklist Controle de Times</h2>
 
 - [x] Novo Time concluído

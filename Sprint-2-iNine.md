@@ -1,4 +1,4 @@
-<h1 align="center">🚨Sprint-2 03/04/2023 a 23/04/2023</h1>
+<h1 align="center">🚨Sprint-2 03/04/23 a 23/04/23</h1>
 
 # 🎯Objetivos da Sprint
 A segunda sprint da aplicação teve como objetivos a realização da avaliação 360° e o controle de turmas, times. A avaliação 360 é fundamental para o desenvolvimento da aplicação, enquanto o controle é fundamental para garantir a coordenação e monitoramento do projeto.

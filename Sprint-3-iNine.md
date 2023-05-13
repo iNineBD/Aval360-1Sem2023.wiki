@@ -57,6 +57,8 @@ https://github.com/iNineBD/1Sem2023/assets/117841950/d63fec6d-f4d1-425d-a893-456
 Com o controle de sprints, você pode gerenciar e acompanhar as avaliações realizadas em ciclos curtos e iterativos, facilitando o controle e a gestão da aplicação.
 Com o controle de sprints, você pode criar, editar, visualizar e excluir sprints, bem como gerenciar as tarefas atribuídas a cada uma delas.
 
+https://github.com/iNineBD/1Sem2023/assets/117841950/37bad4d2-0eba-49f1-ab45-048e6edf2a21
+
 <h2 align="center">Checklist Controle de Sprints</h2>
 
 - [x] Criar nova Sprint
@@ -77,6 +79,6 @@ pip install pwinput
 
 <h1 align="center">🔥Burndown</h1>
 
-
+[![Alt Text](https://github.com/iNineBD/1Sem2023/assets/117841950/6e52b577-005a-4620-83ba-da9732036351)](https://fatecspgov.sharepoint.com/:x:/r/sites/API-1semestre/Shared%20Documents/General/Controle/Burndown%20-%20iNine.xlsx?d=w384dbeb48e7f4130bf8b069653f09751&csf=1&web=1&e=XE3g2R)
 
 

@@ -70,7 +70,7 @@ https://github.com/iNineBD/1Sem2023/assets/117841950/37bad4d2-0eba-49f1-ab45-048
 
 Atualize o pip:
 ```sh
-python pip install
+pip install --upgrade pip
 ```
 Instale o modulo pwinput:
 ```sh

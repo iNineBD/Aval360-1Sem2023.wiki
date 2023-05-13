@@ -6,9 +6,22 @@ A Terceira Sprint tem por objetivos a realização:
 - Controle de Usuários: Gerenciamento de Integrantes, dados e informações do sistema
 - Controle de Sprints: Importante para realizar os prazos e os planejamentos com base nas datas
 
-<h2 align="center">😀Controle de Perfis</h2>
+<h1 align="center">😀Controle de Perfis</h1>
 Em diversas aplicações e sistemas, a implementação de um controle de perfis com cadastro e login é fundamental para garantir a segurança e experiência do usuário. Esse controle possibilita o gerenciamento de usuários, permitindo que eles criem contas, acessem informações personalizadas e interajam com o sistema de forma segura. 
-Este controle, através do login inicial, faz a distinção de quem é Administrador, pra quem é Integrante. E após essa validação, são apresentadas as informações corretas
+Este controle, através do login inicial, faz a distinção de quem é Administrador, pra quem é Integrante. E após essa validação, são apresentadas as informações corretas.<br>
+Os dados de cadastro ja estão sendo automaticamente vinculados com o restante da aplicação.
+
+<h2 align="center">Login</h2>
+Como padrão, são necessários CPF e SENHA do Usuário para login.<br>
+No primeiro login, o Integrante devera entrar com seu código de acesso(disponível para visualização no controle de times)fornecido pela instituição.
+
+***
+
+https://github.com/iNineBD/1Sem2023/assets/117841950/89e501a4-f905-4c56-8593-ca0f97186f3f
+
+<h2 align="center">Cadastro</h2>
+São necessários para cadastro os seguintes dados: Nome completo, CPF, data de nascimento(dd/mm/aaaa), senha.
+
 
 <h2 align="center">Checklist Controle de Perfis</h2>
 
@@ -18,13 +31,31 @@ Este controle, através do login inicial, faz a distinção de quem é Administr
 - [x] Senha Criptografada
 - [x] Validação CPF
 
+<h1 align="center">🧑🏻Controle de Usuários</h1>
+O controle de usuários é fundamental para garantir a segurança, privacidade e gerenciamento correto de dados dos Usuários.<br>
+Com o controle de usuários, você pode definir diferentes níveis de acesso e permissões para cada usuário, de acordo com o seu papel na aplicação. Assim, fazendo com que o administrador obtenha acesso completo á aplicação e ao banco de dados, enquanto o Integrante poderá somente realizar a avaliação 360°.
 
+<h2 align="center">Checklist Controle de Usuários</h2>
 
+- [x] Editar Usuários
+- [x] Excluir Usuários
+- [x] Promover Integrantes á Administrador
 
-# 🧑🏻Controle de Usuários
+<h2 align="center">Dados Salvos em Json</h2>
+
+![image](https://github.com/iNineBD/1Sem2023/assets/117841950/76d331fb-bca6-4c9c-8b30-401c19c8f466)
 
 
 # 📌Controle de Sprints
+Com o controle de sprints, você pode gerenciar e acompanhar as avaliações realizadas em ciclos curtos e iterativos, facilitando o controle e a gestão da aplicação.
+Com o controle de sprints, você pode criar, editar, visualizar e excluir sprints, bem como gerenciar as tarefas atribuídas a cada uma delas.
+
+<h2 align="center">Checklist Controle de Sprints</h2>
+
+- [x] Criar nova Sprint
+- [x] Visualizar Sprint
+- [x] Editar Sprint
+- [x] Excluir Sprint
 
 
 

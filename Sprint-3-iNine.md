@@ -52,9 +52,8 @@ https://github.com/iNineBD/1Sem2023/assets/117841950/d63fec6d-f4d1-425d-a893-456
 - [x] Excluir Usuários
 - [x] Promover Integrantes á Administrador
 
+<h1 align="center">📌Controle de Sprints</h1>
 
-
-# 📌Controle de Sprints
 Com o controle de sprints, você pode gerenciar e acompanhar as avaliações realizadas em ciclos curtos e iterativos, facilitando o controle e a gestão da aplicação.
 Com o controle de sprints, você pode criar, editar, visualizar e excluir sprints, bem como gerenciar as tarefas atribuídas a cada uma delas.
 
@@ -65,17 +64,18 @@ Com o controle de sprints, você pode criar, editar, visualizar e excluir sprint
 - [x] Editar Sprint
 - [x] Excluir Sprint
 
-
-
-
-
-
-
-
-
-
 # ✔Requisitos Necessários para o funcionamento do sistema 
 
+Atualize o pip:
+```sh
+python pip install
+```
+Instale o modulo pwinput:
+```sh
+pip install pwinput
+```
+
+<h1 align="center">🔥Burndown</h1>
 
 
 

@@ -22,6 +22,13 @@ https://github.com/iNineBD/1Sem2023/assets/117841950/89e501a4-f905-4c56-8593-ca0
 <h2 align="center">Cadastro</h2>
 São necessários para cadastro os seguintes dados: Nome completo, CPF, data de nascimento(dd/mm/aaaa), senha.
 
+***
+
+https://github.com/iNineBD/1Sem2023/assets/117841950/f32b130f-07d3-4279-9044-222a49ef43c1
+
+<h2 align="center">Dados Salvos em Json</h2>
+
+![image](https://github.com/iNineBD/1Sem2023/assets/117841950/debefc01-afe7-4da2-a89d-1a02cce9cf10)
 
 <h2 align="center">Checklist Controle de Perfis</h2>
 
@@ -35,15 +42,16 @@ São necessários para cadastro os seguintes dados: Nome completo, CPF, data de 
 O controle de usuários é fundamental para garantir a segurança, privacidade e gerenciamento correto de dados dos Usuários.<br>
 Com o controle de usuários, você pode definir diferentes níveis de acesso e permissões para cada usuário, de acordo com o seu papel na aplicação. Assim, fazendo com que o administrador obtenha acesso completo á aplicação e ao banco de dados, enquanto o Integrante poderá somente realizar a avaliação 360°.
 
+***
+
+https://github.com/iNineBD/1Sem2023/assets/117841950/d63fec6d-f4d1-425d-a893-456cf66955c5
+
 <h2 align="center">Checklist Controle de Usuários</h2>
 
 - [x] Editar Usuários
 - [x] Excluir Usuários
 - [x] Promover Integrantes á Administrador
 
-<h2 align="center">Dados Salvos em Json</h2>
-
-![image](https://github.com/iNineBD/1Sem2023/assets/117841950/76d331fb-bca6-4c9c-8b30-401c19c8f466)
 
 
 # 📌Controle de Sprints

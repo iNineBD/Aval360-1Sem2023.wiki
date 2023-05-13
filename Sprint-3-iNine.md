@@ -13,7 +13,7 @@ Os dados de cadastro ja estão sendo automaticamente vinculados com o restante d
 
 <h2 align="center">Login</h2>
 Como padrão, são necessários CPF e SENHA do Usuário para login.<br>
-No primeiro login, o Integrante devera entrar com seu código de acesso(disponível para visualização no controle de times)fornecido pela instituição.
+No primeiro login, o Integrante devera entrar com o código de acesso do seu time (disponível para visualização no controle de times) fornecido pela instituição.
 
 ***
 

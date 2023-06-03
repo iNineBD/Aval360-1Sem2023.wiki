@@ -20,23 +20,26 @@ Eles representam os resultados através de tabelas utilizando a biblioteca Panda
 </p>
 
 <span id="global">
-##  :white_medium_square: Dash Global
 
+### Dash Global
 
+sasasasas
 
 <span id="turmas">
-##  :white_medium_square: Dash Turmas
 
+### Dash Turmas
 
+asasasasasas
 
 <span id="times">
-##  :white_medium_square: Dash Times
 
+### Dash Times
 
+sasasasas
 
 <span id="inte">
-##  :white_medium_square: Dash Integrantes
 
+### Dash Integrantes
 
 <h1 align="center">Sumário de Dashboards Integrantes</h1>
 <br id="topo">
@@ -46,17 +49,14 @@ Eles representam os resultados através de tabelas utilizando a biblioteca Panda
 </p>
 
 
-
-
-
-
 <span id="inte">
-##  :white_medium_square: Dash Próprio Time
 
+### Dash Próprio Time
 
-
-
-
+sasasasasas
 
 <span id="indi">
-##  :white_medium_square: Dash Individual
+
+### Dash Individual
+
+sasasasasas
